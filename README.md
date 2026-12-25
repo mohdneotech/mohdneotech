@@ -1,58 +1,57 @@
-# Hi, I'm Mohd Nordin Hussain (NORDIN) 👋
+# Hi, I'm Nordin 👋
 
-## About Me
+**Always tinkering.** I'm Head of Solutions at Logicalis Malaysia, working on cloud, security and network architecture, with 20+ years in the industry. After hours I still write code, mostly PHP and Python.
 
-I'm a passionate technical guy with a strong interest in Programming, Integrations, and Automations. I enjoy doing technical stuffs. When I'm not coding, you can find me Cycling or Running.
+[Blog](https://mohdneotech.com) · [Professional profile](https://www.mohdnordin.com) · [LinkedIn](https://www.linkedin.com/in/mohd-nordin-hussain/) · [X](https://x.com/mohdneotech) · [Email](mailto:mohdneotech@gmail.com)
 
-## 🔧 Technologies & Tools
+## 🕌 Free WordPress plugins for masjid and surau
 
-Here are some of the technologies and tools I work with:
+I built these for a working masjid website, then generalised them so any masjid or surau can use them. The interface is in Bahasa Melayu, and committee members (AJK) can run everything without touching code.
 
-- **Programming Languages:** PHP, HTML, CSS, Python, Bash
-- **Web Development:** Laravel, Django, Symfony, Zend, CakePHP
-- **Databases:** MySQL, Informix, PostgreSQL, NoSQL
-- **DevOps:** Docker, Kubernetes
-- **Other:** Microsoft, AWS, Cisco, LogicMonitor, Fortinet, ZScaler, Palo Alto,
+| Plugin | What it does |
+|---|---|
+| [**kariah-khairat**](https://github.com/mohdneotech/kariah-khairat) | Parish registration, death-benefit (khairat) membership and korban/aqiqah, with a member portal |
+| [**kewangan-masjid**](https://github.com/mohdneotech/kewangan-masjid) | Treasurer's ledger with month-end close, audit trail and printable statements |
+| [**paparan-tv-masjid**](https://github.com/mohdneotech/paparan-tv-masjid) | Turns a smart TV into a prayer-time display, using official JAKIM times |
+| [**borang-masjid**](https://github.com/mohdneotech/borang-masjid) | Event registration forms with quotas, waiting lists and CSV export |
+| [**siaran-langsung-masjid**](https://github.com/mohdneotech/siaran-langsung-masjid) | Live and recorded khutbah and ceramah from YouTube or Facebook |
+| [**slaid-masjid**](https://github.com/mohdneotech/slaid-masjid) | Homepage slider with scheduled posters and banners |
+| [**carta-organisasi**](https://github.com/mohdneotech/carta-organisasi) | Drag-and-drop committee organisation chart |
 
-## 🌱 Current Projects
+> AJK masjid atau surau? Ambil je, percuma. Kalau ada masalah, buka issue di repo berkenaan.
+
+## 🔧 Other things I run
+
+| Project | What it is |
+|---|---|
+| **#WaktuSolat** | Prayer-time alerts, running since 2011. [@waktuSolatKL](https://x.com/waktuSolatKL) has 1M+ followers. Now plain PHP 8 and SQLite on one small server. [The full story](https://mohdneotech.com/waktusolat-fifteen-years-of-a-cron-job/) |
+| [**Stranama**](https://stranama.com) | Replaces "Morning Ride" on Strava with Malaysian proverbs, song and film lines, and local jokes |
+| [**NH Games**](https://github.com/mohdneotech/nh-games) | WordPress plugin that shows the games you've played on Steam and PlayStation |
+| [**XENEON EDGE widgets**](https://mohdneotech.com/xeneon-edge/) | Four free widgets for Corsair's desk display: music, waktu solat, calendar and habits |
+
+Older but still here: Python scripts for the [Cisco Meraki](https://github.com/mohdneotech/meraki) and [LogicMonitor](https://github.com/mohdneotech/logicmonitor) APIs.
+
+## 🧰 What I work with
+
+- **At work:** Microsoft Azure and Microsoft security, Cisco and Meraki, Arista, Fortinet, Palo Alto
+- **In code:** PHP, Python, Bash, WordPress, FastAPI, PostgreSQL, MySQL, SQLite
+- **To ship it:** Docker, GitHub Actions, Cloudflare, DigitalOcean
+- **Lately:** MCP servers and self-hosted AI agents ([what I've built so far](https://mohdneotech.com/apa-yang-aku-dah-buat-dengan-hermes-agent-setakat-ni/), in BM)
+
 <details>
+<summary><b>Earlier work</b></summary>
+<br>
 
-<summary>click to collapse</summary>
-
-- WaktuSolat Prayer Alert on Twitter: An automated system delivering prayer times via Twitter, reaching over a million followers, powered by PHP & MySQL on AWS.
-- MUW - Malaysia Scuba Diving Community: An online forum fostering a diving community, enabling the exchange of diving tips and experiences on a phpBB platform.
-- myFAMA (FAMA Intranet): Developed modules for the Federal Agriculture Marketing Authority's Intranet to streamline internal communications and operations.
-- Sistem Maklumat Islam (SisMI) for Brunei e-Gov: Crafted an online portal and operational modules for Brunei's Ministry of Religious Affairs, enhancing governmental digital services.
-- FAMAxchange for FAMA: Migrated and developed new modules for the internal portal of the Federal Agricultural Marketing Authority to facilitate agricultural marketing.
-- Insurance Info for Bank Negara Malaysia: Redesigned the central bank's website and updated content to improve user engagement and information dissemination.
-- Malaysia Web TV: Established an online broadcasting studio with hardware and software setup for video streaming services.
-- SSM e-Info Services: Designed an e-Commerce portal for accessing Malaysian company profiles, handling significant monthly transactions.
-- 1Malaysia IPTV: Developed Malaysia's first internet TV, streaming multiple channels and implementing various streaming technologies.
-- Celcom SMSChat 2323: Managed a server integration project, combining SMS with Internet Relay Chat for enhanced telecommunication services.
-- Komuniti PHP-Nuke Malaysia: Supported and grew a community for PHP-Nuke users, providing resources and tutorials for developers.
-- Portal Perkahwinan.com.my: Created a comprehensive online wedding portal, offering resources and information for couples planning their wedding.
+- **SisMI, Brunei e-Government:** online portal and modules for the Ministry of Religious Affairs
+- **FAMA:** modules for the myFAMA intranet and the FAMAxchange portal
+- **SSM e-Info Services:** e-commerce portal for Malaysian company profiles
+- **Insurance Info, Bank Negara Malaysia:** website redesign and content updates
+- **1Malaysia IPTV:** multi-channel internet TV streaming
+- **Celcom SMSChat 2323:** SMS to Internet Relay Chat integration
+- **Communities:** Komuniti PHP-Nuke Malaysia and MUW, a Malaysian scuba diving forum
 
 </details>
 
-## 📚 Motivation
+---
 
-I've been involved in programming for more than 20 years and wanted to share what I did and my knowledge to the community. I wanted to make sure my programming skills are well maintained by doing small projects and hoping to enhance my skills in Security Orchestration, Automation, and Response (SOAR).
-
-## 💬 Let's Connect
-
-I'm always open to collaborating on interesting projects and connecting with fellow developers. You can reach me on:
-
-- **Email:** mohdneotech@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/mohd-nordin-hussain/
-- **Twitter:** https://www.twitter.com/mohdneotech
-- **Portfolio:** https://www.mohdneotech.com
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohdneotech&show_icons=true&count_private=true&theme=dark)
-
-## 🌟 Fun Fact
-
-I'm a proud g33k and I like to have fun
-
-Thanks for visiting my GitHub profile! 😄
+Not at a keyboard? Probably on a bike: 86,000+ km on Strava so far. 🚴
